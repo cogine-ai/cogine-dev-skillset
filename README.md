@@ -30,6 +30,7 @@ npx skills add https://github.com/cogine-ai/cogine-dev-skillset --skill founder-
 npx skills add https://github.com/cogine-ai/cogine-dev-skillset --skill backlog-ready-spec
 npx skills add https://github.com/cogine-ai/cogine-dev-skillset --skill ai-app-security-audit
 npx skills add https://github.com/cogine-ai/cogine-dev-skillset --skill plan-devex-review
+npx skills add https://github.com/cogine-ai/cogine-dev-skillset --skill vesper-cli
 ```
 
 The `skills` CLI supports installing a whole repository collection with `npx skills add owner/repo` or `npx skills add <github-url>`. See the official [CLI docs](https://skills.sh/docs/cli), [FAQ](https://skills.sh/docs/faq), and a concrete collection example in [Trigger.dev's docs](https://trigger.dev/docs/skills).
@@ -108,6 +109,7 @@ Recommended order for day-to-day engineering work:
 | `takeover` | Continue an existing PR, branch, or agent task | included |
 | `clawpacker` | Package, export, import, and restore portable OpenClaw agents | included |
 | `npm-release-pipeline` | Safe npm package release workflow with readiness checks, pack/publish verification, tags, GitHub Releases, and issue/epic closure | included |
+| `vesper-cli` | Authenticate with Feishu, discover authorized projects and services, and query remote logs through the Vesper CLI | included |
 | `image2-with-codex` | Route image generation to the local image2-with-codex HTTP service (Codex CLI image generation) | included |
 | `ai-slide-templates` | Build polished browser-openable HTML slide decks from Cogine AI templates | included |
 
